@@ -1,0 +1,5 @@
+{
+  "name": "虛擬試衣間",
+  "description": "這款APP應用程式允許用戶上傳一張人物照片和兩張服裝照片，然後利用人工智慧生成人物穿著所選服裝的圖像。",
+  "requestFramePermissions": []
+}
